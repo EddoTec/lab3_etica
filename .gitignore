@@ -1,3 +1,7 @@
 data/*.csv
 data/*.zip
 jars/*.jar
+wanbd.ini
+data/german-credit/
+minio-data/
+notebooks/wandb/
